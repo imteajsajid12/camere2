@@ -1,0 +1,288 @@
+2025-11-08 10:25:21,174 - INFO - ============================================================
+2025-11-08 10:25:21,174 - INFO - V380 Camera Stream - AI Detection System
+2025-11-08 10:25:21,174 - INFO - ============================================================
+2025-11-08 10:25:21,175 - INFO - Daily folder created: public/2025-11-08
+2025-11-08 10:25:21,927 - INFO - Telegram chat ID: 790875483
+2025-11-08 10:25:21,929 - INFO - Loading YOLO model...
+2025-11-08 10:25:21,929 - INFO - Downloading yolov4-tiny.weights...
+2025-11-08 10:25:25,700 - INFO - Downloaded yolov4-tiny.weights
+2025-11-08 10:25:25,700 - INFO - Downloading yolov4-tiny.cfg...
+2025-11-08 10:25:26,260 - INFO - Downloaded yolov4-tiny.cfg
+2025-11-08 10:25:26,260 - INFO - Downloading coco.names...
+2025-11-08 10:25:26,865 - INFO - Downloaded coco.names
+2025-11-08 10:25:26,896 - INFO - YOLO model loaded successfully
+2025-11-08 10:25:26,896 - INFO - Connecting to camera: rtsp://imteaj:12sajib34@192.168.68.101:554/stream1
+2025-11-08 10:25:26,896 - INFO - Trying RTSP URL: rtsp://imteaj:12sajib34@192.168.68.101:554/stream1
+2025-11-08 10:25:30,831 - INFO - Successfully connected to camera!
+2025-11-08 10:25:30,833 - INFO - Frame size: 2304x2592
+2025-11-08 10:25:30,833 - INFO - Camera AI system started
+2025-11-08 10:25:31,776 - INFO - Message sent to Telegram
+2025-11-08 10:25:35,888 - WARNING - Failed to read frame, attempting to reconnect...
+2025-11-08 10:25:40,904 - INFO - Connecting to camera: rtsp://imteaj:12sajib34@192.168.68.101:554/stream1
+2025-11-08 10:25:40,905 - INFO - Trying RTSP URL: rtsp://imteaj:12sajib34@192.168.68.101:554/stream1
+2025-11-08 10:25:43,459 - INFO - Successfully connected to camera!
+2025-11-08 10:25:43,460 - INFO - Frame size: 2304x2592
+2025-11-08 10:25:47,022 - INFO - Processed 100 frames
+2025-11-08 10:25:54,540 - INFO - Processed 200 frames
+2025-11-08 10:26:03,537 - INFO - Processed 300 frames
+2025-11-08 10:26:11,056 - INFO - Processed 400 frames
+2025-11-08 10:26:18,601 - INFO - Processed 500 frames
+2025-11-08 10:26:25,679 - INFO - Processed 600 frames
+2025-11-08 10:26:33,481 - INFO - Processed 700 frames
+2025-11-08 10:26:41,128 - INFO - Processed 800 frames
+2025-11-08 10:26:48,837 - INFO - Processed 900 frames
+2025-11-08 10:26:55,634 - INFO - Processed 1000 frames
+2025-11-08 10:27:03,001 - INFO - Processed 1100 frames
+2025-11-08 10:27:09,774 - INFO - Processed 1200 frames
+2025-11-08 10:27:16,696 - INFO - Processed 1300 frames
+2025-11-08 10:27:23,487 - INFO - Processed 1400 frames
+2025-11-08 10:27:30,560 - INFO - Processed 1500 frames
+2025-11-08 10:27:37,537 - INFO - Processed 1600 frames
+2025-11-08 10:27:44,624 - INFO - Processed 1700 frames
+2025-11-08 10:27:51,351 - INFO - Processed 1800 frames
+2025-11-08 10:27:58,219 - INFO - Processed 1900 frames
+2025-11-08 10:28:05,197 - INFO - Processed 2000 frames
+2025-11-08 10:28:12,155 - INFO - Processed 2100 frames
+2025-11-08 10:28:18,940 - INFO - Processed 2200 frames
+2025-11-08 10:28:25,638 - INFO - Processed 2300 frames
+2025-11-08 10:28:32,682 - INFO - Processed 2400 frames
+2025-11-08 10:28:39,521 - INFO - Processed 2500 frames
+2025-11-08 10:28:46,434 - INFO - Processed 2600 frames
+2025-11-08 10:28:53,023 - INFO - Processed 2700 frames
+2025-11-08 10:28:59,686 - INFO - Processed 2800 frames
+2025-11-08 10:29:06,507 - INFO - Processed 2900 frames
+2025-11-08 10:29:13,357 - INFO - Processed 3000 frames
+2025-11-08 10:29:20,168 - INFO - Processed 3100 frames
+2025-11-08 10:29:28,260 - INFO - Processed 3200 frames
+2025-11-08 10:29:35,239 - INFO - Processed 3300 frames
+2025-11-08 10:29:42,708 - INFO - Processed 3400 frames
+2025-11-08 10:29:49,638 - INFO - Processed 3500 frames
+2025-11-08 10:29:56,368 - INFO - Processed 3600 frames
+2025-11-08 10:30:03,284 - INFO - Processed 3700 frames
+2025-11-08 10:30:10,057 - INFO - Processed 3800 frames
+2025-11-08 10:30:16,923 - INFO - Processed 3900 frames
+2025-11-08 10:30:23,783 - INFO - Processed 4000 frames
+2025-11-08 10:30:30,930 - INFO - Processed 4100 frames
+2025-11-08 10:30:38,061 - INFO - Processed 4200 frames
+2025-11-08 10:30:45,232 - INFO - Processed 4300 frames
+2025-11-08 10:30:52,133 - INFO - Processed 4400 frames
+2025-11-08 10:30:59,185 - INFO - Processed 4500 frames
+2025-11-08 10:31:06,948 - INFO - Processed 4600 frames
+2025-11-08 10:31:15,045 - INFO - Processed 4700 frames
+2025-11-08 10:31:21,949 - INFO - Processed 4800 frames
+2025-11-08 10:31:28,962 - INFO - Processed 4900 frames
+2025-11-08 10:31:35,812 - INFO - Processed 5000 frames
+2025-11-08 10:31:42,925 - INFO - Processed 5100 frames
+2025-11-08 10:31:49,825 - INFO - Processed 5200 frames
+2025-11-08 10:31:56,663 - INFO - Processed 5300 frames
+2025-11-08 10:32:03,605 - INFO - Processed 5400 frames
+2025-11-08 10:32:10,646 - INFO - Processed 5500 frames
+2025-11-08 10:32:17,444 - INFO - Processed 5600 frames
+2025-11-08 10:32:24,528 - INFO - Processed 5700 frames
+2025-11-08 10:32:31,534 - INFO - Processed 5800 frames
+2025-11-08 10:32:38,486 - INFO - Processed 5900 frames
+2025-11-08 10:32:45,529 - INFO - Processed 6000 frames
+2025-11-08 10:32:52,298 - INFO - Processed 6100 frames
+2025-11-08 10:32:59,148 - INFO - Processed 6200 frames
+2025-11-08 10:33:05,638 - INFO - Processed 6300 frames
+2025-11-08 10:33:12,493 - INFO - Processed 6400 frames
+2025-11-08 10:33:19,291 - INFO - Processed 6500 frames
+2025-11-08 10:33:25,990 - INFO - Processed 6600 frames
+2025-11-08 10:33:32,919 - INFO - Processed 6700 frames
+2025-11-08 10:33:39,790 - INFO - Processed 6800 frames
+2025-11-08 10:33:46,737 - INFO - Processed 6900 frames
+2025-11-08 10:33:53,609 - INFO - Processed 7000 frames
+2025-11-08 10:34:00,471 - INFO - Processed 7100 frames
+2025-11-08 10:34:07,340 - INFO - Processed 7200 frames
+2025-11-08 10:34:14,345 - INFO - Processed 7300 frames
+2025-11-08 10:34:21,148 - INFO - Processed 7400 frames
+2025-11-08 10:34:28,510 - INFO - Processed 7500 frames
+2025-11-08 10:34:35,743 - INFO - Processed 7600 frames
+2025-11-08 10:34:42,857 - INFO - Processed 7700 frames
+2025-11-08 10:34:49,702 - INFO - Processed 7800 frames
+2025-11-08 10:34:56,463 - INFO - Processed 7900 frames
+2025-11-08 10:35:03,091 - INFO - Processed 8000 frames
+2025-11-08 10:35:09,749 - INFO - Processed 8100 frames
+2025-11-08 10:35:16,318 - INFO - Processed 8200 frames
+2025-11-08 10:35:22,612 - INFO - Processed 8300 frames
+2025-11-08 10:35:29,474 - INFO - Processed 8400 frames
+2025-11-08 10:35:36,367 - INFO - Processed 8500 frames
+2025-11-08 10:35:43,180 - INFO - Processed 8600 frames
+2025-11-08 10:35:49,972 - INFO - Processed 8700 frames
+2025-11-08 10:35:56,818 - INFO - Processed 8800 frames
+2025-11-08 10:36:03,627 - INFO - Processed 8900 frames
+2025-11-08 10:36:10,469 - INFO - Processed 9000 frames
+2025-11-08 10:36:17,231 - INFO - Processed 9100 frames
+2025-11-08 10:36:24,002 - INFO - Processed 9200 frames
+2025-11-08 10:36:30,942 - INFO - Processed 9300 frames
+2025-11-08 10:36:37,865 - INFO - Processed 9400 frames
+2025-11-08 10:36:44,838 - INFO - Processed 9500 frames
+2025-11-08 10:36:51,607 - INFO - Processed 9600 frames
+2025-11-08 10:36:58,315 - INFO - Processed 9700 frames
+2025-11-08 10:37:05,310 - INFO - Processed 9800 frames
+2025-11-08 10:37:12,368 - INFO - Processed 9900 frames
+2025-11-08 10:37:19,388 - INFO - Processed 10000 frames
+2025-11-08 10:37:26,333 - INFO - Processed 10100 frames
+2025-11-08 10:37:33,322 - INFO - Processed 10200 frames
+2025-11-08 10:37:40,421 - INFO - Processed 10300 frames
+2025-11-08 10:37:47,398 - INFO - Processed 10400 frames
+2025-11-08 10:37:54,709 - INFO - Processed 10500 frames
+2025-11-08 10:38:02,523 - INFO - Processed 10600 frames
+2025-11-08 10:38:10,883 - INFO - Processed 10700 frames
+2025-11-08 10:38:18,644 - INFO - Processed 10800 frames
+2025-11-08 10:38:25,690 - INFO - Processed 10900 frames
+2025-11-08 10:38:32,613 - INFO - Processed 11000 frames
+2025-11-08 10:38:39,459 - INFO - Processed 11100 frames
+2025-11-08 10:38:46,395 - INFO - Processed 11200 frames
+2025-11-08 10:38:53,169 - INFO - Processed 11300 frames
+2025-11-08 10:38:59,857 - INFO - Processed 11400 frames
+2025-11-08 10:39:06,250 - INFO - Processed 11500 frames
+2025-11-08 10:39:13,217 - INFO - Processed 11600 frames
+2025-11-08 10:39:19,906 - INFO - Processed 11700 frames
+2025-11-08 10:39:27,239 - INFO - Processed 11800 frames
+2025-11-08 10:39:34,521 - INFO - Processed 11900 frames
+2025-11-08 10:39:41,702 - INFO - Processed 12000 frames
+2025-11-08 10:39:48,764 - INFO - Processed 12100 frames
+2025-11-08 10:39:55,730 - INFO - Processed 12200 frames
+2025-11-08 10:40:02,649 - INFO - Processed 12300 frames
+2025-11-08 10:40:09,585 - INFO - Processed 12400 frames
+2025-11-08 10:40:16,647 - INFO - Processed 12500 frames
+2025-11-08 10:40:23,550 - INFO - Processed 12600 frames
+2025-11-08 10:40:30,614 - INFO - Processed 12700 frames
+2025-11-08 10:40:37,645 - INFO - Processed 12800 frames
+2025-11-08 10:40:44,688 - INFO - Processed 12900 frames
+2025-11-08 10:40:51,539 - INFO - Processed 13000 frames
+2025-11-08 10:40:58,403 - INFO - Processed 13100 frames
+2025-11-08 10:41:05,520 - INFO - Processed 13200 frames
+2025-11-08 10:41:12,454 - INFO - Processed 13300 frames
+2025-11-08 10:41:19,220 - INFO - Processed 13400 frames
+2025-11-08 10:41:26,149 - INFO - Processed 13500 frames
+2025-11-08 10:41:33,148 - INFO - Processed 13600 frames
+2025-11-08 10:41:40,066 - INFO - Processed 13700 frames
+2025-11-08 10:41:47,056 - INFO - Processed 13800 frames
+2025-11-08 10:41:53,688 - INFO - Processed 13900 frames
+2025-11-08 10:42:00,144 - INFO - Processed 14000 frames
+2025-11-08 10:42:06,596 - INFO - Processed 14100 frames
+2025-11-08 10:42:13,407 - INFO - Processed 14200 frames
+2025-11-08 10:42:20,389 - INFO - Processed 14300 frames
+2025-11-08 10:42:27,420 - INFO - Processed 14400 frames
+2025-11-08 10:42:34,563 - INFO - Processed 14500 frames
+2025-11-08 10:42:41,575 - INFO - Processed 14600 frames
+2025-11-08 10:42:48,411 - INFO - Processed 14700 frames
+2025-11-08 10:42:55,538 - INFO - Processed 14800 frames
+2025-11-08 10:43:02,557 - INFO - Processed 14900 frames
+2025-11-08 10:43:09,475 - INFO - Processed 15000 frames
+2025-11-08 10:43:16,470 - INFO - Processed 15100 frames
+2025-11-08 10:43:23,623 - INFO - Processed 15200 frames
+2025-11-08 10:43:30,931 - INFO - Processed 15300 frames
+2025-11-08 10:43:37,969 - INFO - Processed 15400 frames
+2025-11-08 10:43:44,996 - INFO - Processed 15500 frames
+2025-11-08 10:43:51,986 - INFO - Processed 15600 frames
+2025-11-08 10:43:58,955 - INFO - Processed 15700 frames
+2025-11-08 10:44:05,838 - INFO - Processed 15800 frames
+2025-11-08 10:44:12,737 - INFO - Processed 15900 frames
+2025-11-08 10:44:19,625 - INFO - Processed 16000 frames
+2025-11-08 10:44:26,454 - INFO - Processed 16100 frames
+2025-11-08 10:44:33,615 - INFO - Processed 16200 frames
+2025-11-08 10:44:41,072 - INFO - Processed 16300 frames
+2025-11-08 10:44:48,154 - INFO - Processed 16400 frames
+2025-11-08 10:44:55,192 - INFO - Processed 16500 frames
+2025-11-08 10:45:02,201 - INFO - Processed 16600 frames
+2025-11-08 10:45:09,182 - INFO - Processed 16700 frames
+2025-11-08 10:45:16,601 - INFO - Processed 16800 frames
+2025-11-08 10:45:23,423 - INFO - Processed 16900 frames
+2025-11-08 10:45:30,356 - INFO - Processed 17000 frames
+2025-11-08 10:45:37,157 - INFO - Processed 17100 frames
+2025-11-08 10:45:43,987 - INFO - Processed 17200 frames
+2025-11-08 10:45:50,933 - INFO - Processed 17300 frames
+2025-11-08 10:45:57,970 - INFO - Processed 17400 frames
+2025-11-08 10:46:04,883 - INFO - Processed 17500 frames
+2025-11-08 10:46:12,107 - INFO - Processed 17600 frames
+2025-11-08 10:46:19,067 - INFO - Processed 17700 frames
+2025-11-08 10:46:25,942 - INFO - Processed 17800 frames
+2025-11-08 10:46:32,880 - INFO - Processed 17900 frames
+2025-11-08 10:46:39,793 - INFO - Processed 18000 frames
+2025-11-08 10:46:46,815 - INFO - Processed 18100 frames
+2025-11-08 10:46:53,694 - INFO - Processed 18200 frames
+2025-11-08 10:47:00,703 - INFO - Processed 18300 frames
+2025-11-08 10:47:07,723 - INFO - Processed 18400 frames
+2025-11-08 10:47:14,615 - INFO - Processed 18500 frames
+2025-11-08 10:47:21,514 - INFO - Processed 18600 frames
+2025-11-08 10:47:28,674 - INFO - Processed 18700 frames
+2025-11-08 10:47:35,510 - INFO - Processed 18800 frames
+2025-11-08 10:47:42,575 - INFO - Processed 18900 frames
+2025-11-08 10:47:49,599 - INFO - Processed 19000 frames
+2025-11-08 10:47:56,629 - INFO - Processed 19100 frames
+2025-11-08 10:48:03,607 - INFO - Processed 19200 frames
+2025-11-08 10:48:10,705 - INFO - Processed 19300 frames
+2025-11-08 10:48:17,273 - INFO - Event recording started: public/2025-11-08/videos/event_10-48-11.mp4
+2025-11-08 10:48:28,528 - INFO - Photo sent to Telegram: 🚨 Detection Alert!
+⏰ 2025-11-08 10:48:17
+🎯 Detected: person
+2025-11-08 10:48:29,273 - INFO - Event recording stopped: public/2025-11-08/videos/event_10-48-11.mp4
+2025-11-08 10:48:29,274 - INFO - Duration: 17.30s, Detected: ['person']
+2025-11-08 10:48:35,213 - INFO - Event recording started: public/2025-11-08/videos/event_10-48-29.mp4
+2025-11-08 10:48:38,409 - INFO - Photo sent to Telegram: 🚨 Detection Alert!
+⏰ 2025-11-08 10:48:35
+🎯 Detected: person
+2025-11-08 10:48:39,378 - INFO - Event recording stopped: public/2025-11-08/videos/event_10-48-29.mp4
+2025-11-08 10:48:39,378 - INFO - Duration: 9.47s, Detected: ['person']
+2025-11-08 10:48:45,070 - INFO - Event recording started: public/2025-11-08/videos/event_10-48-39.mp4
+2025-11-08 10:48:48,327 - INFO - Photo sent to Telegram: 🚨 Detection Alert!
+⏰ 2025-11-08 10:48:45
+🎯 Detected: bird
+2025-11-08 10:48:48,788 - INFO - Event recording stopped: public/2025-11-08/videos/event_10-48-39.mp4
+2025-11-08 10:48:48,788 - INFO - Duration: 9.20s, Detected: ['bird']
+2025-11-08 10:48:49,189 - WARNING - Failed to read frame, attempting to reconnect...
+2025-11-08 10:48:54,197 - INFO - Connecting to camera: rtsp://imteaj:12sajib34@192.168.68.101:554/stream1
+2025-11-08 10:48:54,197 - INFO - Trying RTSP URL: rtsp://imteaj:12sajib34@192.168.68.101:554/stream1
+2025-11-08 10:48:56,292 - INFO - Successfully connected to camera!
+2025-11-08 10:48:56,293 - INFO - Frame size: 2304x2592
+2025-11-08 10:48:59,580 - INFO - Processed 19400 frames
+2025-11-08 10:49:06,347 - INFO - Processed 19500 frames
+2025-11-08 10:49:13,147 - INFO - Processed 19600 frames
+2025-11-08 10:49:19,894 - INFO - Processed 19700 frames
+2025-11-08 10:49:26,733 - INFO - Processed 19800 frames
+2025-11-08 10:49:34,698 - INFO - Processed 19900 frames
+2025-11-08 10:49:42,837 - INFO - Processed 20000 frames
+2025-11-08 10:49:50,293 - INFO - Processed 20100 frames
+2025-11-08 10:49:57,491 - INFO - Processed 20200 frames
+2025-11-08 10:50:04,608 - INFO - Processed 20300 frames
+2025-11-08 10:50:11,721 - INFO - Processed 20400 frames
+2025-11-08 10:50:18,602 - INFO - Processed 20500 frames
+2025-11-08 10:50:25,571 - INFO - Processed 20600 frames
+2025-11-08 10:50:32,597 - INFO - Processed 20700 frames
+2025-11-08 10:50:39,671 - INFO - Processed 20800 frames
+2025-11-08 10:50:47,198 - INFO - Processed 20900 frames
+2025-11-08 10:50:53,964 - INFO - Processed 21000 frames
+2025-11-08 10:51:00,895 - INFO - Processed 21100 frames
+2025-11-08 10:51:07,766 - INFO - Processed 21200 frames
+2025-11-08 10:51:15,206 - INFO - Processed 21300 frames
+2025-11-08 10:51:22,302 - INFO - Processed 21400 frames
+2025-11-08 10:51:29,210 - INFO - Processed 21500 frames
+2025-11-08 10:51:37,116 - INFO - Processed 21600 frames
+2025-11-08 10:51:49,112 - INFO - Processed 21700 frames
+2025-11-08 10:51:59,489 - INFO - Processed 21800 frames
+2025-11-08 10:52:09,190 - INFO - Processed 21900 frames
+2025-11-08 10:54:41,638 - INFO - ============================================================
+2025-11-08 10:54:41,638 - INFO - V380 Camera Stream - AI Detection System
+2025-11-08 10:54:41,638 - INFO - ============================================================
+2025-11-08 10:54:41,639 - INFO - Daily folder created: public/2025-11-08
+2025-11-08 10:54:43,020 - INFO - Telegram chat ID: 790875483
+2025-11-08 10:54:43,022 - INFO - Loading YOLO model...
+2025-11-08 10:54:43,058 - INFO - YOLO model loaded successfully
+2025-11-08 10:54:43,058 - INFO - Connecting to camera: rtsp://imteaj:12sajib34@192.168.68.101:554/stream1
+2025-11-08 10:54:43,058 - INFO - Trying RTSP URL: rtsp://imteaj:12sajib34@192.168.68.101:554/stream1
+2025-11-08 10:54:46,026 - INFO - Successfully connected to camera!
+2025-11-08 10:54:46,026 - INFO - Frame size: 2304x2592
+2025-11-08 10:54:46,026 - INFO - ✅ Telegram async queue started
+2025-11-08 10:54:46,027 - INFO - 🎥 Camera AI system started (OPTIMIZED)
+2025-11-08 10:54:47,241 - INFO - 📱 Message sent to Telegram
+2025-11-08 10:54:53,333 - INFO - Processed 100 frames
+2025-11-08 10:55:00,833 - INFO - Processed 200 frames
+2025-11-08 10:55:07,661 - INFO - Processed 300 frames
+2025-11-08 10:55:14,732 - INFO - Processed 400 frames
+2025-11-08 10:55:21,915 - INFO - Processed 500 frames
+2025-11-08 10:55:28,756 - INFO - Processed 600 frames
+2025-11-08 10:55:36,379 - INFO - Processed 700 frames
+2025-11-08 10:55:43,533 - INFO - Processed 800 frames
